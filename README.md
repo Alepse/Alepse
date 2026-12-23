@@ -8,9 +8,6 @@ I build B2B SaaS dashboards, search experiences and e-commerce storefronts.
 I enjoy turning Figma designs into clean, responsive interfaces that are easy to maintain.
 I'm mainly a frontend developer, currently building up my backend skills to grow into full-stack.
 
-- 💼 Frontend Engineer at Outrank Strategy (remote, US)
-- 🧪 I test with Vitest and React Testing Library
-- 📫 [kenespela@gmail.com](mailto:kenespela@gmail.com)
 
 ## 🌐 Socials
 
