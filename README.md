@@ -61,5 +61,5 @@ I'm mainly a frontend developer, currently building up my backend skills to grow
 
 - **Outrank Strategy** (Nov 2025 to present): modernizing a pest control platform into a multi-tenant SaaS, including a drag-and-drop dispatch scheduler
 - **Kowalskamoda** (Jan to Feb 2026): Shopify storefront stability, conversion and technical SEO fixes
-- **Idea Venture Studio** (Aug to Nov 2025): redesigned [Unity Trials](https://unitytrials.org) in Next.js with typo-tolerant clinical study search
+- **Idea Venture Studio** (Aug to Nov 2025): redesigned Unity Trials in Next.js with typo-tolerant clinical study search
 - **DOST-V** (Feb to May 2025): built Syncko, a knowledge management portal with Next.js, Prisma and PostgreSQL
